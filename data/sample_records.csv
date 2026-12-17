@@ -1,0 +1,7 @@
+order_id,customer,amount,status
+101,Ada,120.50,paid
+102,Bola,80.00,paid
+103,Chidi,-15.00,paid
+104,Dara,abc,paid
+105,Efe,45.25,pending
+106,Femi,200.00,paid

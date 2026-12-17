@@ -1,0 +1,23 @@
+[
+  {
+    "order_id": 101,
+    "customer": "Ada",
+    "amount": 120.5,
+    "taxed_amount": 132.55,
+    "running_total": 132.55
+  },
+  {
+    "order_id": 102,
+    "customer": "Bola",
+    "amount": 80.0,
+    "taxed_amount": 88.0,
+    "running_total": 220.55
+  },
+  {
+    "order_id": 106,
+    "customer": "Femi",
+    "amount": 200.0,
+    "taxed_amount": 220.0,
+    "running_total": 440.55
+  }
+]

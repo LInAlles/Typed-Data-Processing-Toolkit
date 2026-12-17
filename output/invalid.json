@@ -1,0 +1,32 @@
+[
+  {
+    "row_number": 4,
+    "reason": "non_positive_amount",
+    "raw_row": {
+      "order_id": "103",
+      "customer": "Chidi",
+      "amount": "-15.00",
+      "status": "paid"
+    }
+  },
+  {
+    "row_number": 5,
+    "reason": "invalid_amount",
+    "raw_row": {
+      "order_id": "104",
+      "customer": "Dara",
+      "amount": "abc",
+      "status": "paid"
+    }
+  },
+  {
+    "row_number": 6,
+    "reason": "unpaid_or_unsupported_status",
+    "raw_row": {
+      "order_id": "105",
+      "customer": "Efe",
+      "amount": "45.25",
+      "status": "pending"
+    }
+  }
+]
